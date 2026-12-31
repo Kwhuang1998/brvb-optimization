@@ -1,0 +1,5 @@
+&run
+  L=8, J2=0.325, J3=0.480, family='all', grid=.false.,
+  nrandom=0, maxiter=2, threads=1, zero_shells_on_axes=.false.,
+  output_prefix='out/check'
+/

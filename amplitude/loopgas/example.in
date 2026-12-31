@@ -1,0 +1,6 @@
+# Short 6x6 calculation. Use larger batches for physical estimates.
+# control  draws_per_batch  burn_per_rank  training_limit  RNG_seed  tolerance
+control 512 128 4 2711 0.0002
+bonds 0.14 0.11 0.10
+# point  J2/J1  J3/J1
+point 0.00 0.00

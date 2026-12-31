@@ -1,0 +1,8 @@
+&run
+  L=48, family='all', grid=.true.,
+  j2min=0., j2max=0.8, j2step=0.005,
+  j3min=0., j3max=0.8, j3step=0.005,
+  nrandom=4, maxiter=480, seed=20261020, threads=1,
+  radius=4.0, gtol=3.e-6, zero_shells_on_axes=.false.,
+  output_prefix='out/fine161_L48'
+/

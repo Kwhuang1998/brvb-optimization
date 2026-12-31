@@ -1,0 +1,13 @@
+&scan
+  space='C', optimizer='LBFGS', lx=4, ly=4,
+  npoints=1, j2_values=.50, j3_values=.12,
+  amplitude_file='amplitude/permanent/full/examples/seed16.dat',
+  output_dir='runs/test-full', seed=43837,
+  base_samples=64, max_samples=64, measure_samples=128, measure_min_samples=128,
+  full_support=.true., guide_fraction=.05, pilot_samples=16,
+  burn_steps=64, stride=8, blocks=4,
+  gradient_stop_only=.true., gradient_tol=0.0002,
+  min_epochs=3, max_epochs=6, eta=.01, max_step=.001,
+  compact_output=.true., measure_spin_structure=.true.,
+  wall_seconds=120., reserve_seconds=2., resume=.false.
+/

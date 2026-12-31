@@ -1,0 +1,9 @@
+&run
+ mode='point', prefix='out/point',
+ j2_min=0.40, j3_min=0.20, L=48,
+ nstarts=12, sa_steps=1800, maxiter=400,
+ row_sweeps=1, neighbor_sweeps=1,
+ grid_restarts=1, reanneal_period=0,
+ exact_polish=.true., gtol=3.0e-6,
+ seed=20260908
+/

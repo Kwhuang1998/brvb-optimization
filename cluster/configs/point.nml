@@ -1,0 +1,6 @@
+&run
+  L=48, J2=0.325, J3=0.480, family='all', grid=.false.,
+  nrandom=4, maxiter=480, seed=20261020, threads=1,
+  radius=4.0, gtol=3.e-6, zero_shells_on_axes=.false.,
+  output_prefix='out/point'
+/

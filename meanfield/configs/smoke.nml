@@ -1,0 +1,9 @@
+&run
+ mode='scan', prefix='out/smoke', L=16,
+ nx=5, ny=5, j2_min=0.0, j2_max=0.8, j3_min=0.0, j3_max=0.8,
+ nstarts=2, sa_steps=160, maxiter=160,
+ row_sweeps=2, neighbor_sweeps=1, n_anchor_seeds=2,
+ grid_restarts=1, reanneal_period=7, reanneal_steps=100,
+ exact_polish=.true., gtol=2.0e-5,
+ seed=20260908
+/

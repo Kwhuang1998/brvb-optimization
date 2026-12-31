@@ -1,0 +1,13 @@
+&run
+ mode='scan', prefix='out/fine161_L48', L=48,
+ nx=161, ny=161, j2_min=0.0, j2_max=0.8, j3_min=0.0, j3_max=0.8,
+ nstarts=16, sa_steps=2400, maxiter=400,
+ nanchors=5, n_anchor_seeds=3,
+ anchor_j2=0.10,0.75,0.60,0.30,0.40,
+ anchor_j3=0.05,0.05,0.20,0.55,0.20,
+ row_sweeps=2, neighbor_sweeps=2,
+ grid_restarts=2, reanneal_period=11, reanneal_steps=800,
+ nrho=3, rho=100.0,1000.0,10000.0,
+ amp_max=12.0, exact_polish=.true., number_tol=1.0e-8, gtol=3.0e-6,
+ seed=20260908
+/

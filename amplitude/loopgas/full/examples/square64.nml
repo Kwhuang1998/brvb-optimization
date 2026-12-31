@@ -1,0 +1,7 @@
+&job
+  task='train', lx=8, ly=8, j2=.30, j3=.25, seed=3721,
+  amplitude_file='runs/seed64.dat', output_dir='runs/test64',
+  guide_floor=.004, burn=24, low=32, high=128, extent=4,
+  min_updates=5, gradient_tol=.0005, sampling_level=1,
+  max_epochs=8, slice_seconds=0, perturb=.false.
+/
